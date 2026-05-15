@@ -17,15 +17,18 @@
 
         @bagistoVite(['src/Resources/assets/css/app.css', 'src/Resources/assets/js/app.js'], 'installer')
 
-        <link
-            href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap"
-            rel="stylesheet"
-        />
+{{--        <link--}}
+{{--            href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap"--}}
+{{--            rel="stylesheet"--}}
+{{--        />--}}
 
-        <link
-            href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&display=swap"
-            rel="stylesheet"
-        />
+{{--        <link--}}
+{{--            href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&display=swap"--}}
+{{--            rel="stylesheet"--}}
+{{--        />--}}
+
+        <link href="{{ asset('google/googleapis.css') }}"/>
+        <link href="{{ asset('google/googleapis2.css') }}"/>
 
         <link
             type="image/x-icon"
@@ -564,8 +567,8 @@
                                         type="text"
                                         name="db_prefix"
                                         ::value="envData.db_prefix"
-                                        ::rules="{ 
-                                            max: 4, 
+                                        ::rules="{
+                                            max: 4,
                                             regex: /^[a-zA-Z0-9_]*$/
                                         }"
                                         :label="trans('installer::app.installer.index.environment-configuration.database-prefix')"

@@ -33,8 +33,8 @@
         name="currency"
         content="{{ core()->getBaseCurrency()->toJson() }}"
     >
-    <meta 
-        name="generator" 
+    <meta
+        name="generator"
         content="Bagisto"
     >
 
@@ -42,15 +42,8 @@
 
     @bagistoVite(['src/Resources/assets/css/app.css', 'src/Resources/assets/js/app.js'])
 
-    <link
-        href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap"
-        rel="stylesheet"
-    />
-
-    <link
-        href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&display=swap"
-        rel="stylesheet"
-    />
+    <link href="{{ asset('google/googleapis.css') }}"/>
+    <link href="{{ asset('google/googleapis2.css') }}"/>
 
     <link
         rel="preload"
